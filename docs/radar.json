@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T07:48:39.803Z",
+ "generatedAt": "2026-11-28T20:01:41.182Z",
  "sources": {
   "prestocks": "https://prestocks.com/api/prestocks",
   "stonkfun": "https://www.stonkfun.xyz/api/public/v1",
@@ -11,12 +11,12 @@
   "value": "token amount × PreStocks tokenPrice"
  },
  "totals": {
-  "memes": 9570,
+  "memes": 9572,
   "graduated": 280,
-  "heldValueUsd": 359709.55675121304,
-  "curveValueUsd": 22368.261497041745,
-  "poolValueUsd": 337341.2952541713,
-  "prestocksMarketValueUsd": 0
+  "heldValueUsd": 357465.3996243822,
+  "curveValueUsd": 22263.888948615735,
+  "poolValueUsd": 335201.5106757665,
+  "prestocksMarketValueUsd": 5561723.179092782
  },
  "tokens": [
   {
@@ -25,14 +25,14 @@
    "mint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
    "image": "https://www.prestocks.com/logos/anthropic.png",
    "url": "https://www.prestocks.com/anthropic",
-   "price": 66.39338775857526,
-   "valuationUsd": 1116343373494,
-   "supply": 0,
+   "price": 65.12723261943557,
+   "valuationUsd": 1114662650602,
+   "supply": 51961.830975749996,
    "launchable": true,
-   "memes": 4941,
+   "memes": 4943,
    "graduated": 117,
    "aboutToGraduate": 0,
-   "graduationRate": 0.023679417122040074,
+   "graduationRate": 0.023669836131903703,
    "topMemes": [
     {
      "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
@@ -40,9 +40,9 @@
      "name": "Skynet",
      "status": "graduated",
      "mode": "reward",
-     "marketCapUsd": 88347,
+     "marketCapUsd": 76673,
      "peakMarketCapUsd": 420630,
-     "volume24hUsd": 7733,
+     "volume24hUsd": 6419,
      "imageUrl": "https://axiomtrading-v2.axiom-cdn.io/GNWw35H4tr5ddEgBtpQCVEzPaRt9iieUa2f7rpVrageS.webp",
      "createdAt": "2026-09-09T15:21:14.728Z"
     },
@@ -52,9 +52,9 @@
      "name": "artificial gooner intelligence",
      "status": "graduated",
      "mode": "reward",
-     "marketCapUsd": 60247,
+     "marketCapUsd": 56912,
      "peakMarketCapUsd": 11185589,
-     "volume24hUsd": 1443,
+     "volume24hUsd": 1173,
      "imageUrl": "https://gateway.irys.xyz/7TvJFKgw3euHaDDQoccZH9BUzv14nVABgntUBeBXRLy1",
      "createdAt": "2026-09-04T14:47:25.952Z"
     },
@@ -64,9 +64,9 @@
      "name": "BUTTHOLE",
      "status": "graduated",
      "mode": "reward",
-     "marketCapUsd": 27864,
+     "marketCapUsd": 29104,
      "peakMarketCapUsd": 6772770,
-     "volume24hUsd": 2123,
+     "volume24hUsd": 2467,
      "imageUrl": "https://gateway.irys.xyz/CwPUFPnbHxAKQq71YFYTHSRovwTt2hZqYne3RGbp2a5Z",
      "createdAt": "2026-08-05T21:45:04.100Z"
     },
@@ -76,7 +76,7 @@
      "name": "Anthropic",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 16696,
+     "marketCapUsd": 16365,
      "peakMarketCapUsd": 26046,
      "volume24hUsd": 0,
      "imageUrl": "https://axiomtrading-v2.axiom-cdn.io/BTZK1B3pCoBDD1vy5e4bDBM4bwvvhkKUMTuKABkGWwGp.webp",
@@ -88,7 +88,7 @@
      "name": "Anthropic",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 14710,
+     "marketCapUsd": 14419,
      "peakMarketCapUsd": 21789,
      "volume24hUsd": 0,
      "imageUrl": "https://axiom-sol-v2.sfo3.cdn.digitaloceanspaces.com/BTZK1B3pCoBDD1vy5e4bDBM4bwvvhkKUMTuKABkGWwGp.webp",
@@ -101,28 +101,28 @@
     "name": "Skynet",
     "status": "graduated",
     "mode": "reward",
-    "marketCapUsd": 88347,
+    "marketCapUsd": 76673,
     "peakMarketCapUsd": 420630,
-    "volume24hUsd": 7733,
+    "volume24hUsd": 6419,
     "imageUrl": "https://axiomtrading-v2.axiom-cdn.io/GNWw35H4tr5ddEgBtpQCVEzPaRt9iieUa2f7rpVrageS.webp",
     "createdAt": "2026-09-09T15:21:14.728Z"
    },
    "curves": {
-    "vaults": 4900,
-    "funded": 4624,
-    "amount": 137.53984854999845,
-    "valueUsd": 9131.736497035763
+    "vaults": 4902,
+    "funded": 4626,
+    "amount": 138.07555257999843,
+    "valueUsd": 8992.478631934666
    },
    "graduatedPools": {
     "pools": 97,
     "otherPools": 9,
-    "amount": 2290.994837470001,
-    "valueUsd": 152106.90859703987
+    "amount": 2279.3901903700007,
+    "valueUsd": 148450.37515868657
    },
    "held": {
-    "amount": 2428.5346860199998,
-    "valueUsd": 161238.64509407565,
-    "shareOfSupply": null
+    "amount": 2417.4657429499994,
+    "valueUsd": 157442.85379062124,
+    "shareOfSupply": 0.046523875266793496
    }
   },
   {
@@ -131,9 +131,9 @@
    "mint": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
    "image": "https://www.prestocks.com/logos/openai.png",
    "url": "https://www.prestocks.com/openai",
-   "price": 708.5330569116371,
-   "valuationUsd": 1054564698106,
-   "supply": 0,
+   "price": 723.6716927588674,
+   "valuationUsd": 1056347388109,
+   "supply": 2354.1506651370287,
    "launchable": true,
    "memes": 3161,
    "graduated": 108,
@@ -146,7 +146,7 @@
      "name": "melon",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 13598,
+     "marketCapUsd": 13889,
      "peakMarketCapUsd": 22996,
      "volume24hUsd": 0,
      "imageUrl": "https://axiom-sol-v2.sfo3.cdn.digitaloceanspaces.com/EtJPwX6RJsE1f1gHckxQaDqYUsEnx7ETuURVk5fkpump.webp",
@@ -158,7 +158,7 @@
      "name": "Pierre Computer Company",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 10937,
+     "marketCapUsd": 11171,
      "peakMarketCapUsd": 23095,
      "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/89rioHbCC2cszVJwfC7mVph2hBaQfyhTiY78h9uhP7Uw",
@@ -170,9 +170,9 @@
      "name": "GIANT PAIR OF TITS",
      "status": "graduated",
      "mode": "reward",
-     "marketCapUsd": 10670,
+     "marketCapUsd": 10898,
      "peakMarketCapUsd": 1653072,
-     "volume24hUsd": 10,
+     "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/AYimHeWRR7jBuoxmjES2u6mhNy59VNdpApYGBTPKwiW8",
      "createdAt": "2026-09-06T19:32:07.230Z"
     },
@@ -182,7 +182,7 @@
      "name": "Open Asshole Intelligence",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 10638,
+     "marketCapUsd": 10866,
      "peakMarketCapUsd": 22413,
      "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/8Tkxj5BWPPtKHB3b1jejDrCAfGLRXc7EnuxTZcCtDXqY",
@@ -194,7 +194,7 @@
      "name": "Gothic Phat Tits",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 10559,
+     "marketCapUsd": 10785,
      "peakMarketCapUsd": 22411,
      "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/BrNZp6mcYvzhmqujRU4uaCd9a4nwRVwov63t3Amthn2B",
@@ -202,33 +202,33 @@
     }
    ],
    "hottestMeme": {
-    "mint": "CpcgnprGb6jMV5SY8oRuyALRByr9rNkYsdw8AVMCvdoN",
-    "symbol": "OPENINU",
-    "name": "OpenInu",
+    "mint": "CFrQFyoA3grHbZmjz3f7w7jLcf7xcRH1hRH44xbcPRtn",
+    "symbol": "INFERENCE",
+    "name": "Inference",
     "status": "graduated",
-    "mode": "reward",
-    "marketCapUsd": 1672,
-    "peakMarketCapUsd": 305361,
-    "volume24hUsd": 13,
-    "imageUrl": "https://gateway.irys.xyz/58zzhnNf77LsScZL8rTvbDzb8BaDMDAdMh7pWicwr6zt",
-    "createdAt": "2026-09-17T23:34:17.958Z"
+    "mode": "standard",
+    "marketCapUsd": 2292,
+    "peakMarketCapUsd": 91237,
+    "volume24hUsd": 5,
+    "imageUrl": "https://proximaimage.hel1.your-objectstorage.com/launch-images/efa213d0-ca09-42a5-b3c3-582b5dcb418d",
+    "createdAt": "2026-09-22T01:01:57.168Z"
    },
    "curves": {
     "vaults": 2933,
     "funded": 2827,
     "amount": 6.943659270000052,
-    "valueUsd": 4919.812128725964
+    "valueUsd": 5024.929657861739
    },
    "graduatedPools": {
     "pools": 71,
     "otherPools": 2,
     "amount": 130.01506745999995,
-    "valueUsd": 92119.97319200648
+    "valueUsd": 94088.2239529365
    },
    "held": {
     "amount": 136.95872673,
-    "valueUsd": 97039.78532073244,
-    "shareOfSupply": null
+    "valueUsd": 99113.15361079824,
+    "shareOfSupply": 0.05817755369621935
    }
   },
   {
@@ -237,8 +237,8 @@
    "mint": "PrekqLJvJ3qVdXmBGDiexvwUTF4rLFDa6HWS4HJbw9S",
    "image": "https://www.prestocks.com/logos/neuralink.png",
    "url": "https://www.prestocks.com/neuralink",
-   "price": 403.711684153947,
-   "valuationUsd": 69912999996,
+   "price": 397.9926535192589,
+   "valuationUsd": 69292985559,
    "supply": 0,
    "launchable": true,
    "memes": 396,
@@ -252,9 +252,9 @@
      "name": "Neuracat",
      "status": "graduated",
      "mode": "reward",
-     "marketCapUsd": 12493,
+     "marketCapUsd": 12316,
      "peakMarketCapUsd": 259859,
-     "volume24hUsd": 239,
+     "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/9geB4BDLw71FM1PyQ15CBVxqWyu288dMiek9JeLiYaDs",
      "createdAt": "2026-08-06T03:56:59.535Z"
     },
@@ -264,9 +264,9 @@
      "name": "GEORGE DROYD",
      "status": "graduated",
      "mode": "reward",
-     "marketCapUsd": 12129,
+     "marketCapUsd": 11958,
      "peakMarketCapUsd": 547575,
-     "volume24hUsd": 103,
+     "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/27U5GSuuVuA56LAE69SgkVzZDRjxKzjnncwpaGRMwwac",
      "createdAt": "2026-08-06T03:42:57.287Z"
     },
@@ -276,7 +276,7 @@
      "name": "GEORGE DROID",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 8395,
+     "marketCapUsd": 8276,
      "peakMarketCapUsd": 25501,
      "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/HUVnffEn5rwJyRGVbuuN2njKFKBkgFhgJfy2RoPjqPco",
@@ -288,7 +288,7 @@
      "name": "Neuralink Dog",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 8343,
+     "marketCapUsd": 8225,
      "peakMarketCapUsd": 12388,
      "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/21okFUJSdMkg9aiCTonWjTDuCrn27LPo46ouLrbfUGzE",
@@ -300,7 +300,7 @@
      "name": "LIMITLESS",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 8257,
+     "marketCapUsd": 8140,
      "peakMarketCapUsd": 12197,
      "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/6m8kUaNNeHaQN1E4AD9EeKJbyq46CbDXpGqYy9oYCj6t",
@@ -308,32 +308,32 @@
     }
    ],
    "hottestMeme": {
-    "mint": "9TwJc2mFyFKEvMKeQ1bZbqoZNTYJN9PE1ES4Dp2SHquQ",
-    "symbol": "NCAT",
-    "name": "Neuracat",
+    "mint": "9cc7SKNhEWvCjVieqGhQPJaSVf85DxCvua9FW4DfA9vq",
+    "symbol": "GERTRUDE",
+    "name": "PIG BRAIN",
     "status": "graduated",
     "mode": "reward",
-    "marketCapUsd": 12493,
-    "peakMarketCapUsd": 259859,
-    "volume24hUsd": 239,
-    "imageUrl": "https://gateway.irys.xyz/9geB4BDLw71FM1PyQ15CBVxqWyu288dMiek9JeLiYaDs",
-    "createdAt": "2026-08-06T03:56:59.535Z"
+    "marketCapUsd": 5296,
+    "peakMarketCapUsd": 62434,
+    "volume24hUsd": 0,
+    "imageUrl": "https://gateway.irys.xyz/6yUHkiBnKdBsfYc47d5VCk7Qyb74SbQdWUeAtRLQVPa5",
+    "createdAt": "2026-09-11T17:00:35.847Z"
    },
    "curves": {
     "vaults": 372,
     "funded": 344,
     "amount": 7.34921573900001,
-    "valueUsd": 2966.964263202388
+    "valueUsd": 2924.933873250115
    },
    "graduatedPools": {
     "pools": 13,
     "otherPools": 0,
     "amount": 74.801384167,
-    "valueUsd": 30198.192779105953
+    "valueUsd": 29770.40137153781
    },
    "held": {
     "amount": 82.15059990600001,
-    "valueUsd": 33165.15704230834,
+    "valueUsd": 32695.335244787926,
     "shareOfSupply": null
    }
   },
@@ -343,8 +343,8 @@
    "mint": "Pre8AREmFPtoJFT8mQSXQLh56cwJmM7CFDRuoGBZiUP",
    "image": "https://www.prestocks.com/logos/polymarket.png",
    "url": "https://www.prestocks.com/polymarket",
-   "price": 120.94909644738865,
-   "valuationUsd": 14195218067,
+   "price": 120.94758292483074,
+   "valuationUsd": 14194180005,
    "supply": 0,
    "launchable": true,
    "memes": 507,
@@ -358,9 +358,9 @@
      "name": "insidoor",
      "status": "graduated",
      "mode": "reward",
-     "marketCapUsd": 17157,
+     "marketCapUsd": 17279,
      "peakMarketCapUsd": 1309659,
-     "volume24hUsd": 94,
+     "volume24hUsd": 125,
      "imageUrl": "https://gateway.irys.xyz/BMeHoFz22JiZeEyeF3t8x3LQRAiv8XksWBNtSQxksFXF",
      "createdAt": "2026-08-06T03:27:51.904Z"
     },
@@ -396,7 +396,7 @@
      "mode": "reward",
      "marketCapUsd": 7558,
      "peakMarketCapUsd": 193947,
-     "volume24hUsd": 74,
+     "volume24hUsd": 5,
      "imageUrl": "https://gateway.irys.xyz/8zZYnZktVpY21vWgG67Qyzq2exYp5SuAPceFquDPKmVs",
      "createdAt": "2026-09-22T18:26:22.169Z"
     },
@@ -406,9 +406,9 @@
      "name": "Gut Says",
      "status": "graduated",
      "mode": "reward",
-     "marketCapUsd": 5679,
+     "marketCapUsd": 5891,
      "peakMarketCapUsd": 536502,
-     "volume24hUsd": 0,
+     "volume24hUsd": 62,
      "imageUrl": "https://gateway.irys.xyz/G1Ecgqf3QEGTyeEsjNQpY73RmNMs87V9kmGzyoMxyDHM",
      "createdAt": "2026-09-08T14:12:55.090Z"
     }
@@ -419,9 +419,9 @@
     "name": "insidoor",
     "status": "graduated",
     "mode": "reward",
-    "marketCapUsd": 17157,
+    "marketCapUsd": 17279,
     "peakMarketCapUsd": 1309659,
-    "volume24hUsd": 94,
+    "volume24hUsd": 125,
     "imageUrl": "https://gateway.irys.xyz/BMeHoFz22JiZeEyeF3t8x3LQRAiv8XksWBNtSQxksFXF",
     "createdAt": "2026-08-06T03:27:51.904Z"
    },
@@ -429,17 +429,17 @@
     "vaults": 495,
     "funded": 472,
     "amount": 8.571597200000012,
-    "valueUsd": 1036.726936450968
+    "valueUsd": 1036.7139631452485
    },
    "graduatedPools": {
     "pools": 15,
     "otherPools": 1,
-    "amount": 257.559743109,
-    "valueUsd": 31151.61821025509
+    "amount": 258.07251218,
+    "valueUsd": 31213.24656750994
    },
    "held": {
-    "amount": 266.131340309,
-    "valueUsd": 32188.34514670605,
+    "amount": 266.64410938,
+    "valueUsd": 32249.960530655186,
     "shareOfSupply": null
    }
   },
@@ -449,8 +449,8 @@
    "mint": "PreLWGkkeqG1s4HEfFZSy9moCrJ7btsHuUtfcCeoRua",
    "image": "https://www.prestocks.com/logos/kalshi.png",
    "url": "https://www.prestocks.com/kalshi",
-   "price": 885.9317101442934,
-   "valuationUsd": 36127859611,
+   "price": 885.6874409321232,
+   "valuationUsd": 36121629745,
    "supply": 0,
    "launchable": true,
    "memes": 226,
@@ -464,7 +464,7 @@
      "name": "will this coin go up?",
      "status": "graduated",
      "mode": "reward",
-     "marketCapUsd": 7741,
+     "marketCapUsd": 7739,
      "peakMarketCapUsd": 41511,
      "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/52gLuanQKUj9ePHU3NCVKP5PKUMZAYRVF9uvQkM3foLq",
@@ -476,7 +476,7 @@
      "name": "BETCOIN",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 7316,
+     "marketCapUsd": 7313,
      "peakMarketCapUsd": 16565,
      "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/4qkrB6wZhWKcRyEawmEYvtPXFJ6iRudrjkp2W4Nu3wvp",
@@ -488,7 +488,7 @@
      "name": "TAKE THE RISK",
      "status": "graduated",
      "mode": "reward",
-     "marketCapUsd": 7096,
+     "marketCapUsd": 7094,
      "peakMarketCapUsd": 206445,
      "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/Ane2s22BjNJzKsDL2rYfKyAXf75d3VXmN7LXvsJxpUw",
@@ -500,7 +500,7 @@
      "name": "Kalish v Kalshi",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 6418,
+     "marketCapUsd": 6416,
      "peakMarketCapUsd": 19857,
      "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/HfvMdxspYKYvQ4mSbv1HBkp1xuAM8z21uan8rZ5j58N4",
@@ -512,7 +512,7 @@
      "name": "KALSH KAT",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 6005,
+     "marketCapUsd": 6003,
      "peakMarketCapUsd": 9857,
      "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/BFNsXegFmeusGZnzThfQdWTFWzy6YDLam9d6NiQy7qPQ",
@@ -525,7 +525,7 @@
     "name": "ICOLEAST",
     "status": "new",
     "mode": "reward",
-    "marketCapUsd": 2963,
+    "marketCapUsd": 2962,
     "peakMarketCapUsd": 6369,
     "volume24hUsd": 0,
     "imageUrl": "https://gateway.irys.xyz/4DhHmtrtfAcRR4jC51WY3TQgGh6gg1hjL4bDdpaCqWu1",
@@ -535,17 +535,17 @@
     "vaults": 215,
     "funded": 205,
     "amount": 1.0794087860000015,
-    "valueUsd": 956.282471725757
+    "valueUsd": 956.0188053919911
    },
    "graduatedPools": {
     "pools": 7,
     "otherPools": 0,
     "amount": 16.829023797,
-    "valueUsd": 14909.365832535223
+    "valueUsd": 14905.255020150735
    },
    "held": {
     "amount": 17.908432583000003,
-    "valueUsd": 15865.64830426098,
+    "valueUsd": 15861.273825542727,
     "shareOfSupply": null
    }
   },
@@ -555,9 +555,9 @@
    "mint": "PreZad18qfPtbxNpMtMuAuX2zVpvkEU8DnJx56faCWd",
    "image": "https://www.prestocks.com/logos/figureai.png",
    "url": "https://www.prestocks.com/figureai",
-   "price": 157.33798453833413,
-   "valuationUsd": 37216991743,
-   "supply": 0,
+   "price": 157.32627740518433,
+   "valuationUsd": 37248329260,
+   "supply": 3012.597366259,
    "launchable": true,
    "memes": 77,
    "graduated": 3,
@@ -570,7 +570,7 @@
      "name": "Figure it out",
      "status": "new",
      "mode": "standard",
-     "marketCapUsd": 19265,
+     "marketCapUsd": 19263,
      "peakMarketCapUsd": 20770,
      "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/DAvL1vb74VPp4RRTwJCuqVzhUR5niA5LYuiJuTqg7uFH",
@@ -594,7 +594,7 @@
      "name": "TINCAN",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 3676,
+     "marketCapUsd": 3675,
      "peakMarketCapUsd": 16657,
      "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/6fhgDKyativGJiUaSAQyUMmvzZqum3AVzJCyckTM6Aud",
@@ -626,33 +626,33 @@
     }
    ],
    "hottestMeme": {
-    "mint": "ixJGwRBujZtm6euZEjXfYENvzKN7u4TbrPRqQVEgH7b",
-    "symbol": "FigureSI",
-    "name": "FigureSI",
+    "mint": "9B2hSdBJtGo2JrBoLvMPJmAXn8jCsxL6GqScJoTd2MoY",
+    "symbol": "BAYMAX",
+    "name": "BAYMAX",
     "status": "new",
     "mode": "reward",
-    "marketCapUsd": 3158,
-    "peakMarketCapUsd": 3703,
-    "volume24hUsd": 0,
-    "imageUrl": null,
-    "createdAt": "2026-09-29T19:20:41.260Z"
+    "marketCapUsd": 2578,
+    "peakMarketCapUsd": 4535,
+    "volume24hUsd": 6,
+    "imageUrl": "https://gateway.irys.xyz/AoiEFn4MUDYZ6RazDupkcU7buS9pmoWaMcNCpoEWBBfC",
+    "createdAt": "2026-09-06T07:40:50.263Z"
    },
    "curves": {
     "vaults": 77,
     "funded": 74,
-    "amount": 10.601340560000004,
-    "valueUsd": 1667.993557114895
+    "amount": 10.559921787000004,
+    "valueUsd": 1661.3531844386125
    },
    "graduatedPools": {
     "pools": 3,
     "otherPools": 3,
     "amount": 42.759165931,
-    "valueUsd": 6727.640988123741
+    "valueUsd": 6727.140400874812
    },
    "held": {
-    "amount": 53.360506491,
-    "valueUsd": 8395.634545238636,
-    "shareOfSupply": null
+    "amount": 53.319087718000006,
+    "valueUsd": 8388.493585313425,
+    "shareOfSupply": 0.017698710194456183
    }
   },
   {
@@ -661,8 +661,8 @@
    "mint": "PresTj4Yc2bAR197Er7wz4UUKSfqt6FryBEdAriBoQB",
    "image": "https://www.prestocks.com/logos/anduril.png",
    "url": "https://www.prestocks.com/anduril",
-   "price": 134.65331121723565,
-   "valuationUsd": 116377900629,
+   "price": 132.57167968895908,
+   "valuationUsd": 116487488974,
    "supply": 0,
    "launchable": true,
    "memes": 154,
@@ -676,9 +676,9 @@
      "name": "WARCAT",
      "status": "graduated",
      "mode": "reward",
-     "marketCapUsd": 9837,
+     "marketCapUsd": 9685,
      "peakMarketCapUsd": 674095,
-     "volume24hUsd": 5,
+     "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/J5qEukWau8d8RjBSbrUDTWPgREF3jvk9mxw8f9HTs4tK",
      "createdAt": "2026-08-06T19:13:28.616Z"
     },
@@ -688,7 +688,7 @@
      "name": "BOOM",
      "status": "graduated",
      "mode": "reward",
-     "marketCapUsd": 8279,
+     "marketCapUsd": 8151,
      "peakMarketCapUsd": 620033,
      "volume24hUsd": 1,
      "imageUrl": "https://gateway.irys.xyz/9vsB3bwG1QUnL9tjxSp4qVrQ919ATVBUNwdy3pJUiwpu",
@@ -700,7 +700,7 @@
      "name": "KIRKINATOR",
      "status": "graduated",
      "mode": "reward",
-     "marketCapUsd": 7614,
+     "marketCapUsd": 7496,
      "peakMarketCapUsd": 1007053,
      "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/DShdVj8JNM8K4bb9U5Yokh9WC9DsTEZgnQR4WApjpoif",
@@ -712,7 +712,7 @@
      "name": "Anduril Industries",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 5830,
+     "marketCapUsd": 5740,
      "peakMarketCapUsd": 17951,
      "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/13vTM9rNfAcp5kgcWCU1nyHWR9RywW1QxutYhz8tfxKR",
@@ -724,7 +724,7 @@
      "name": "This is Bob. Copy and paste him",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 5693,
+     "marketCapUsd": 5605,
      "peakMarketCapUsd": 17754,
      "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/BeH4tNJHDisHXowfCn2BuZzPRAcQ6ScbSUZmbNPvRa7H",
@@ -732,32 +732,32 @@
     }
    ],
    "hottestMeme": {
-    "mint": "8DPB5jBFyu32HPxfXXb4UEvBnGPaNBe5sWjk1XjFezH",
-    "symbol": "WC",
-    "name": "WARCAT",
+    "mint": "HJnsMdBZy1c8XGGPvp5n8Tk85DM67qBJXWzS22Bh8n3T",
+    "symbol": "BOOM",
+    "name": "BOOM",
     "status": "graduated",
     "mode": "reward",
-    "marketCapUsd": 9837,
-    "peakMarketCapUsd": 674095,
-    "volume24hUsd": 5,
-    "imageUrl": "https://gateway.irys.xyz/J5qEukWau8d8RjBSbrUDTWPgREF3jvk9mxw8f9HTs4tK",
-    "createdAt": "2026-08-06T19:13:28.616Z"
+    "marketCapUsd": 8151,
+    "peakMarketCapUsd": 620033,
+    "volume24hUsd": 1,
+    "imageUrl": "https://gateway.irys.xyz/9vsB3bwG1QUnL9tjxSp4qVrQ919ATVBUNwdy3pJUiwpu",
+    "createdAt": "2026-08-13T20:25:26.129Z"
    },
    "curves": {
     "vaults": 135,
     "funded": 129,
     "amount": 9.614842717,
-    "valueUsd": 1294.6704086769726
+    "valueUsd": 1274.6558489378451
    },
    "graduatedPools": {
     "pools": 3,
     "otherPools": 0,
     "amount": 38.438422306999996,
-    "valueUsd": 5175.860841604003
+    "valueUsd": 5095.846209832543
    },
    "held": {
     "amount": 48.053265024,
-    "valueUsd": 6470.531250280977,
+    "valueUsd": 6370.502058770388,
     "shareOfSupply": null
    }
   },
@@ -767,8 +767,8 @@
    "mint": "Pre9atBqkocK1QngFy7Q7zvyQictEFpXdLi6bZ2qnYy",
    "image": "https://www.prestocks.com/logos/oura.png",
    "url": "https://www.prestocks.com/oura",
-   "price": 30.141514986332385,
-   "valuationUsd": 13253584809,
+   "price": 30.137176011544792,
+   "valuationUsd": 13254646729,
    "supply": 0,
    "launchable": true,
    "memes": 95,
@@ -782,9 +782,9 @@
      "name": "Aura Farming",
      "status": "graduated",
      "mode": "reward",
-     "marketCapUsd": 6109,
+     "marketCapUsd": 6108,
      "peakMarketCapUsd": 342713,
-     "volume24hUsd": 112,
+     "volume24hUsd": 12,
      "imageUrl": "https://pub-03d440fb1e034bbdae70fd623f58ea37.r2.dev/logos/82408bb973f893e47643bc7274163a743b6930d02975fe5461a4b6d1276f8e5a.png",
      "createdAt": "2026-10-08T17:38:20.985Z"
     },
@@ -806,7 +806,7 @@
      "name": "I sleep",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 2675,
+     "marketCapUsd": 2674,
      "peakMarketCapUsd": 3466,
      "volume24hUsd": 0,
      "imageUrl": null,
@@ -830,7 +830,7 @@
      "name": "The Ring",
      "status": "new",
      "mode": "standard",
-     "marketCapUsd": 2617,
+     "marketCapUsd": 2616,
      "peakMarketCapUsd": 3274,
      "volume24hUsd": 0,
      "imageUrl": "https://gateway.irys.xyz/AYRdKsKgKMKojt7g9jwQApsuvofqSFvWaDp937aRjQvH",
@@ -843,9 +843,9 @@
     "name": "Aura Farming",
     "status": "graduated",
     "mode": "reward",
-    "marketCapUsd": 6109,
+    "marketCapUsd": 6108,
     "peakMarketCapUsd": 342713,
-    "volume24hUsd": 112,
+    "volume24hUsd": 12,
     "imageUrl": "https://pub-03d440fb1e034bbdae70fd623f58ea37.r2.dev/logos/82408bb973f893e47643bc7274163a743b6930d02975fe5461a4b6d1276f8e5a.png",
     "createdAt": "2026-10-08T17:38:20.985Z"
    },
@@ -853,17 +853,17 @@
     "vaults": 95,
     "funded": 79,
     "amount": 6.390560304000001,
-    "valueUsd": 192.62116917407687
+    "valueUsd": 192.59344069403923
    },
    "graduatedPools": {
     "pools": 2,
     "otherPools": 0,
     "amount": 164.282877478,
-    "valueUsd": 4951.734813500943
+    "valueUsd": 4951.021994237533
    },
    "held": {
     "amount": 170.67343778199998,
-    "valueUsd": 5144.355982675021,
+    "valueUsd": 5143.615434931572,
     "shareOfSupply": null
    }
   },
@@ -873,8 +873,8 @@
    "mint": "PreDc2cmtrna6MC8z6pYMoQJbbJGAuimCK3AxQ81ZpQ",
    "image": "https://www.prestocks.com/logos/databricks.png",
    "url": "https://www.prestocks.com/databricks",
-   "price": 278.50740114450247,
-   "valuationUsd": 211672866214,
+   "price": 275.11993773625244,
+   "valuationUsd": 212039644264,
    "supply": 0,
    "launchable": true,
    "memes": 11,
@@ -888,8 +888,8 @@
      "name": "PUDG",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 2043,
-     "peakMarketCapUsd": 2043,
+     "marketCapUsd": 2018,
+     "peakMarketCapUsd": 2049,
      "volume24hUsd": 0,
      "imageUrl": "https://pub-5d5031973d6b4480978d1c0f07c65f6a.r2.dev/img-1795761609514-387164.png",
      "createdAt": "2026-11-27T06:43:06.455Z"
@@ -900,7 +900,7 @@
      "name": "brick",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 1981,
+     "marketCapUsd": 1957,
      "peakMarketCapUsd": 2025,
      "volume24hUsd": 0,
      "imageUrl": null,
@@ -912,8 +912,8 @@
      "name": "dd",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 1978,
-     "peakMarketCapUsd": 1978,
+     "marketCapUsd": 1954,
+     "peakMarketCapUsd": 1984,
      "volume24hUsd": 0,
      "imageUrl": "https://axiomtrading.sfo3.cdn.digitaloceanspaces.com/METAaH6MMZZgy2CTEJq3QdNi7AFVTV3NxHFBfFgLEDd.webp",
      "createdAt": "2026-11-26T15:33:24.188Z"
@@ -924,8 +924,8 @@
      "name": "DataInu",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 1965,
-     "peakMarketCapUsd": 1965,
+     "marketCapUsd": 1941,
+     "peakMarketCapUsd": 1971,
      "volume24hUsd": 0,
      "imageUrl": null,
      "createdAt": "2026-11-25T04:52:19.399Z"
@@ -936,8 +936,8 @@
      "name": "PUDGE",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 1961,
-     "peakMarketCapUsd": 1961,
+     "marketCapUsd": 1937,
+     "peakMarketCapUsd": 1966,
      "volume24hUsd": 0,
      "imageUrl": "https://pbs.twimg.com/media/HX8ZQ-tbwAALjdP.jpg",
      "createdAt": "2026-11-25T05:30:56.310Z"
@@ -949,7 +949,7 @@
     "name": "Brick by brick",
     "status": "new",
     "mode": "reward",
-    "marketCapUsd": 1961,
+    "marketCapUsd": 1937,
     "peakMarketCapUsd": 2054,
     "volume24hUsd": 0,
     "imageUrl": "https://image.solanatracker.io/proxy?url=https%3A%2F%2Fipfs-forward.solanatracker.io%2Fipfs%2FQmREJuKw5FDz8SF7XewMKKyWmHwRHmFmvb3DFWWeoLT5ed",
@@ -959,7 +959,7 @@
     "vaults": 11,
     "funded": 11,
     "amount": 0.564261327,
-    "valueUsd": 157.15095574911828
+    "valueUsd": 155.23954115121518
    },
    "graduatedPools": {
     "pools": 0,
@@ -969,7 +969,7 @@
    },
    "held": {
     "amount": 0.564261327,
-    "valueUsd": 157.15095574911828,
+    "valueUsd": 155.23954115121518,
     "shareOfSupply": null
    }
   },
@@ -979,8 +979,8 @@
    "mint": "Pre5Ygpr1i66wM2Jgx22KSXfqG1nzbu6MidxjWkDWht",
    "image": "https://www.prestocks.com/logos/ramp.png",
    "url": "https://www.prestocks.com/ramp",
-   "price": 173.68011799855628,
-   "valuationUsd": 68540825250,
+   "price": 176.30235720642506,
+   "valuationUsd": 68752794668,
    "supply": 0,
    "launchable": true,
    "memes": 2,
@@ -994,9 +994,9 @@
      "name": "Up Only",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 2042,
+     "marketCapUsd": 2073,
      "peakMarketCapUsd": 2782,
-     "volume24hUsd": 14,
+     "volume24hUsd": 0,
      "imageUrl": "https://axiom-sol-v2.sfo3.cdn.digitaloceanspaces.com/7XZ122T32AqJnDHbqVB4Uwup5hcZFuVJ1aZ27PXLpump.webp",
      "createdAt": "2026-11-26T15:33:24.188Z"
     },
@@ -1006,7 +1006,7 @@
      "name": "RAMP COIN",
      "status": "new",
      "mode": "reward",
-     "marketCapUsd": 2022,
+     "marketCapUsd": 2052,
      "peakMarketCapUsd": 2702,
      "volume24hUsd": 668,
      "imageUrl": "https://pub-03d440fb1e034bbdae70fd623f58ea37.r2.dev/logos/d95dd8c784ff864ea829471af53a8b81f724f6310448425df55748dc9cf48591.png",
@@ -1019,7 +1019,7 @@
     "name": "RAMP COIN",
     "status": "new",
     "mode": "reward",
-    "marketCapUsd": 2022,
+    "marketCapUsd": 2052,
     "peakMarketCapUsd": 2702,
     "volume24hUsd": 668,
     "imageUrl": "https://pub-03d440fb1e034bbdae70fd623f58ea37.r2.dev/logos/d95dd8c784ff864ea829471af53a8b81f724f6310448425df55748dc9cf48591.png",
@@ -1029,7 +1029,7 @@
     "vaults": 2,
     "funded": 2,
     "amount": 0.255084518,
-    "valueUsd": 44.30310918584485
+    "valueUsd": 44.97200181026476
    },
    "graduatedPools": {
     "pools": 0,
@@ -1039,7 +1039,7 @@
    },
    "held": {
     "amount": 0.255084518,
-    "valueUsd": 44.30310918584485,
+    "valueUsd": 44.97200181026476,
     "shareOfSupply": null
    }
   },
@@ -1049,8 +1049,8 @@
    "mint": "PrefHVWKEPEPjWTb2PtLoTuhyXXA8sfPqM4pXeCcb9v",
    "image": "https://www.prestocks.com/logos/crusoe.png",
    "url": "https://www.prestocks.com/crusoe",
-   "price": 199.5762676238176,
-   "valuationUsd": 30412692499,
+   "price": 202.57736442779233,
+   "valuationUsd": 30377468793,
    "supply": 0,
    "launchable": false,
    "memes": 0,
@@ -1084,8 +1084,8 @@
    "image": "https://www.prestocks.com/logos/elevenlabs.png",
    "url": "https://www.prestocks.com/elevenlabs",
    "price": 0,
-   "valuationUsd": 23814788290,
-   "supply": 0,
+   "valuationUsd": 23848508934,
+   "supply": 800,
    "launchable": false,
    "memes": 0,
    "graduated": 0,
@@ -1108,7 +1108,7 @@
    "held": {
     "amount": 0,
     "valueUsd": 0,
-    "shareOfSupply": null
+    "shareOfSupply": 0
    }
   },
   {
@@ -1118,8 +1118,8 @@
    "image": "https://www.prestocks.com/logos/higgsfield.png",
    "url": "https://www.prestocks.com/higgsfield",
    "price": 0,
-   "valuationUsd": 16755051953,
-   "supply": 0,
+   "valuationUsd": 16778995445,
+   "supply": 720,
    "launchable": false,
    "memes": 0,
    "graduated": 0,
@@ -1142,7 +1142,7 @@
    "held": {
     "amount": 0,
     "valueUsd": 0,
-    "shareOfSupply": null
+    "shareOfSupply": 0
    }
   },
   {
@@ -1152,7 +1152,7 @@
    "image": "https://www.prestocks.com/logos/zipline.png",
    "url": "https://www.prestocks.com/zipline",
    "price": 0,
-   "valuationUsd": 19739744347,
+   "valuationUsd": 19825455066,
    "supply": 0,
    "launchable": false,
    "memes": 0,
